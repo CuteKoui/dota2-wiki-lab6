@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dota 2 Wiki</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#home">Dota 2 Wiki</a>
+        <nav class="nav">
+            <a href="#home">Головна сторінка</a>
+            <a href="#heroes">Герої</a>
+            <a href="#meta">Мета</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <p class="subtitle">Презентація сайту</p>
+                <h1>DOTA 2 WIKI</h1>
+                <p class="hero-text">Повна база знань для гравців Dota 2: герої, предмети, патчі, гайди та корисна інформація в одному місці.</p>
+                <div class="hero-actions">
+                    <a class="button" href="#about">Детальніше</a>
+                    <button class="button js-button" id="welcomeBtn" type="button">Привітання</button>
+                    <button class="button js-button" id="themeBtn" type="button">Змінити тему</button>
+                </div>
+            </div>
+            <div class="hero-mark">»»»</div>
+        </section>
+
+        <section id="about" class="about section">
+            <img class="fantasy-art" src="images/medusa.jpg" alt="Medusa fantasy art">
+            <article class="about-text">
+                <h2>DOTA 2 WIKI</h2>
+                <p class="lead">Повна база знань для гравців Dota 2</p>
+                <p>На сайті зібрано коротку інформацію про героїв, актуальну мету, новини патчів та поради для гравців.</p>
+                <button class="button js-button" id="confirmBtn" type="button">Перевірити інтерес</button>
+                <p id="answerText" class="answer-text"></p>
+            </article>
+        </section>
+
+        <section class="news section">
+            <h2 class="vertical-title">ГОЛОВНА СТОРІНКА</h2>
+            <div class="cards">
+                <article class="news-card">
+                    <div class="card-image image-one"></div>
+                    <h3>Переможці та програли нового патчу</h3>
+                    <p>Минулого тижня Dota отримала балансний патч. Деякі герої стали сильнішими, а інші потребують коригування.</p>
+                </article>
+                <article class="news-card">
+                    <div class="card-image image-two"></div>
+                    <h3>Вийшов анонс наступного івента</h3>
+                    <p>Гравці обговорюють нові карти, нагороди та можливі зміни. Очікується оновлення з новими завданнями.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="heroes" class="heroes section">
+            <h2>ГЕРОЇ</h2>
+            <p class="section-description">Натисни на героя, щоб побачити повідомлення. Також можна знайти героя через пошук.</p>
+            <div class="hero-tools">
+                <input id="heroSearch" type="text" placeholder="Пошук героя...">
+                <button class="button js-button" id="randomHeroBtn" type="button">Випадковий герой</button>
+            </div>
+            <div class="heroes-grid" aria-label="Список героїв Dota 2">
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png" alt="Anti-Mage"><figcaption>Anti-Mage</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/axe.png" alt="Axe"><figcaption>Axe</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png" alt="Invoker"><figcaption>Invoker</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/pudge.png" alt="Pudge"><figcaption>Pudge</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png" alt="Crystal Maiden"><figcaption>Crystal Maiden</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/juggernaut.png" alt="Juggernaut"><figcaption>Juggernaut</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png" alt="Lina"><figcaption>Lina</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/phantom_assassin.png" alt="Phantom Assassin"><figcaption>Phantom Assassin</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/nevermore.png" alt="Shadow Fiend"><figcaption>Shadow Fiend</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" alt="Sniper"><figcaption>Sniper</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/rubick.png" alt="Rubick"><figcaption>Rubick</figcaption></figure>
+                <figure class="hero-card"><img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lion.png" alt="Lion"><figcaption>Lion</figcaption></figure>
+            </div>
+        </section>
+
+        <section id="meta" class="meta section">
+            <h2>МЕТА</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Герой</th>
+                            <th>Pick %</th>
+                            <th>Win %</th>
+                            <th>Роль</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Pudge</td><td>29.78%</td><td>50.47%</td><td>Support / Roamer</td></tr>
+                        <tr><td>Lion</td><td>28.13%</td><td>49.77%</td><td>Support</td></tr>
+                        <tr><td>Invoker</td><td>23.75%</td><td>50.73%</td><td>Mid</td></tr>
+                        <tr><td>Witch Doctor</td><td>20.14%</td><td>51.48%</td><td>Support</td></tr>
+                        <tr><td>Sniper</td><td>19.19%</td><td>50.80%</td><td>Carry</td></tr>
+                        <tr><td>Rubick</td><td>18.90%</td><td>50.11%</td><td>Support</td></tr>
+                        <tr><td>Axe</td><td>18.29%</td><td>53.93%</td><td>Offlane</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <button class="button js-button meta-btn" id="highlightMetaBtn" type="button">Підсвітити найкращий Win %</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Загорний Денис • ФІТ 2-6</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
